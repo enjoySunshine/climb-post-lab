@@ -44,6 +44,8 @@ export async function faithfulContours() {
   </svg>`;
 }
 
+export {climbPost} from "./climbPost.js";
+
 export async function faithfulContour() {
   const faithful = await tsv("data/faithful.tsv", autoType);
 
